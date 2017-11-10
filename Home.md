@@ -4,11 +4,11 @@
 
 ## Images(free & CC )
 
-Unsplash
-randomuser
-Pixabay
-depositphotos
-Icons
+* Unsplash
+* randomuser
+* Pixabay
+* depositphotos
+* Icons
 
 http://www.pixellove.com/free-ios-and-android-icons
 http://www.streamlineicons.com/
